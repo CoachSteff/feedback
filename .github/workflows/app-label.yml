@@ -1,0 +1,24 @@
+name: Add app label
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const body = context.payload.issue.body || '';
+            const match = body.match(/^### App\s+(Dayshade|Agentshade)\s*$/m);
+            if (!match) return;
+            await github.rest.issues.addLabels({
+              ...context.repo,
+              issue_number: context.issue.number,
+              labels: [match[1].toLowerCase()],
+            });
