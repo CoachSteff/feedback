@@ -1,18 +1,15 @@
 name: "Dayshade: bug report"
 description: Something in Dayshade does not work as it should.
-labels: [bug]
+labels: [bug, dayshade]
 body:
   - type: markdown
     attributes:
       value: Thanks for reporting. Issues are public, so please leave out personal details.
-  - type: dropdown
+  - type: input
     id: app
     attributes:
       label: App
-      options:
-        - Dayshade
-        - Agentshade
-      default: 0
+      value: Dayshade
     validations:
       required: true
   - type: input

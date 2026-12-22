@@ -1,15 +1,12 @@
 name: "Dayshade: idea"
 description: Suggest something for Dayshade.
-labels: [idea]
+labels: [idea, dayshade]
 body:
-  - type: dropdown
+  - type: input
     id: app
     attributes:
       label: App
-      options:
-        - Dayshade
-        - Agentshade
-      default: 0
+      value: Dayshade
     validations:
       required: true
   - type: textarea
