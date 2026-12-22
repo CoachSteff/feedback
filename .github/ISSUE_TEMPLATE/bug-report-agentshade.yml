@@ -1,0 +1,57 @@
+name: "Agentshade: bug report"
+description: Something in Agentshade does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Issues are public, so please leave out personal details.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Dayshade
+        - Agentshade
+      default: 1
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      placeholder: For example 1.10.1
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu > About This Mac.
+      placeholder: For example 27.0.1
+    validations:
+      required: true
+  - type: input
+    id: mac-model
+    attributes:
+      label: Mac model
+      description: Apple menu > About This Mac.
+      placeholder: For example MacBook Air M2, 2022
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What did you do, and what happened?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
