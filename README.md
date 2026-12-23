@@ -14,6 +14,10 @@ This is the place for bug reports and ideas about these three apps:
 
 You need a free GitHub account to post. Everything here is public, so please leave out personal details, and check screenshots before you attach them.
 
-## Code contributions
+## Ways to take part
 
-This repository holds no code for the apps, and we don't take code contributions. Bug reports and ideas are very welcome.
+- **Report a bug** or **share an idea** with the links above.
+- **Share a Dayshade colour scheme** or an **Agentshade harness recipe**: [choose a template](https://github.com/CoachSteff/feedback/issues/new/choose).
+- **Ask a question or show what you made** in [Discussions](https://github.com/CoachSteff/feedback/discussions).
+
+The apps have a single author, so code pull requests are not merged. What ships is credited in each app's changelog.

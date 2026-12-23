@@ -1,0 +1,69 @@
+name: "Agentshade: harness recipe"
+description: Tell us where an agent app writes its transcripts, so Agentshade can show it.
+labels: [harness, agentshade]
+body:
+  - type: markdown
+    attributes:
+      value: A harness recipe is a description, not code. Steff's agents turn an accepted recipe into a built-in harness, credited in the changelog. Issues are public, so please leave out personal details.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      value: Agentshade
+    validations:
+      required: true
+  - type: input
+    id: agent-app
+    attributes:
+      label: Name of the agent app
+      placeholder: For example Zed's agent panel
+    validations:
+      required: true
+  - type: input
+    id: folder
+    attributes:
+      label: Folder it writes its transcripts in
+      placeholder: For example ~/.example/sessions
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - Claude Code
+        - Codex
+        - Mistral Vibe
+        - opencode
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: turn-end
+    attributes:
+      label: How a finished turn is marked
+      description: If you know it, for example a line or field that appears when the agent is done.
+    validations:
+      required: false
+  - type: textarea
+    id: sample
+    attributes:
+      label: Short sample
+      description: Optional. A few lines from one transcript.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Privacy
+      options:
+        - label: The sample holds nothing private (no names, paths, prompts or keys of mine or anyone else's).
+          required: true
+  - type: checkboxes
+    id: grant
+    attributes:
+      label: Grant
+      options:
+        - label: I made this myself and I release it under CC0 1.0, so it can be included in any version of the app.
+          required: true

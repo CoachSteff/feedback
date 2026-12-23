@@ -1,0 +1,49 @@
+name: "Dayshade: colour scheme"
+description: Share a colour scheme you made in Dayshade.
+labels: [scheme, dayshade]
+body:
+  - type: markdown
+    attributes:
+      value: Schemes Steff picks are listed with your GitHub handle. Issues are public, so please leave out personal details, and check a screenshot before you attach it.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      value: Dayshade
+    validations:
+      required: true
+  - type: input
+    id: scheme-name
+    attributes:
+      label: Scheme name
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: The scheme as JSON
+      description: Export it in Settings › Colours and paste the file's contents here.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional. Drag an image here.
+    validations:
+      required: false
+  - type: input
+    id: handle
+    attributes:
+      label: GitHub handle to credit
+      placeholder: "@yourhandle"
+    validations:
+      required: true
+  - type: checkboxes
+    id: grant
+    attributes:
+      label: Grant
+      options:
+        - label: I made this myself and I release it under CC0 1.0, so it can be included in any version of the app.
+          required: true
