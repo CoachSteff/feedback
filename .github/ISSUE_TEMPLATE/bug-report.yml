@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Dayshade or Agentshade does not work as it should.
+description: Something in Dayshade, Agentshade or Tabletop does not work as it should.
 labels: [bug]
 body:
   - type: markdown
@@ -12,6 +12,7 @@ body:
       options:
         - Dayshade
         - Agentshade
+        - Tabletop
     validations:
       required: true
   - type: input

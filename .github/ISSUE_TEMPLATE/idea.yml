@@ -1,5 +1,5 @@
 name: Idea
-description: Suggest something for Dayshade or Agentshade.
+description: Suggest something for Dayshade, Agentshade or Tabletop.
 labels: [idea]
 body:
   - type: dropdown
@@ -9,6 +9,7 @@ body:
       options:
         - Dayshade
         - Agentshade
+        - Tabletop
     validations:
       required: true
   - type: textarea

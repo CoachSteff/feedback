@@ -1,9 +1,10 @@
-# Feedback for Dayshade and Agentshade
+# Feedback for Dayshade, Agentshade and Tabletop
 
-This is the place for bug reports and ideas about these two Mac apps:
+This is the place for bug reports and ideas about these three apps:
 
 - [Dayshade](https://dayshade.coachsteff.live)
 - [Agentshade](https://agentshade.coachsteff.live)
+- [Tabletop](https://tabletop.coachsteff.live) (Mac, iPhone and iPad)
 
 ## What goes where
 

@@ -1,0 +1,57 @@
+name: "Tabletop: bug report"
+description: Something in Tabletop does not work as it should.
+labels: [bug, tabletop]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Issues are public, so please leave out personal details.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      value: Tabletop
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: "On the Mac: Settings > About. If you see no version on iPhone or iPad, write unknown."
+      placeholder: For example 0.12.1
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Mac
+        - iPhone
+        - iPad
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: "Mac: Apple menu > About This Mac. iPhone and iPad: Settings > General > About."
+      placeholder: For example macOS 27.0.1 or iOS 27.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What did you do, and what happened?
+      placeholder: |
+        1. Open ...
+        2. Click or tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
