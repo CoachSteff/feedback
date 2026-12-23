@@ -16,7 +16,7 @@ body:
     id: app-version
     attributes:
       label: App version
-      description: "On the Mac: Settings > About. If you see no version on iPhone or iPad, write unknown."
+      description: "Mac: Tabletop > Settings > About. iPhone and iPad: tap the gear at the top of Tabletop's list of repos, then scroll down to About. No About there? You have an older version: write unknown."
       placeholder: For example 0.12.1
     validations:
       required: true
